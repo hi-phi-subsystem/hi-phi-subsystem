@@ -35,7 +35,7 @@ We're a [sisasystem](https://pluralpedia.org/w/Sisasystem) full of Niru Kaijitsu
 We use [Pluralspace](https://pluralspace.app) (Website) and Pluralkit (Discord bot), you can ask for our Discord or to exchange Pluralspace users.
 <br>We're sort of active on Tumblr too (@/purgatorial-guide).</br>
 
-Wee can list a few of our members/alters of the subsystem.
+We can list a few of our members/alters of the subsystem.
 
 </div>
 
